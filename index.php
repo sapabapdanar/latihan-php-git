@@ -1,4 +1,5 @@
 <?php
 $nama = "Latihan Git";
-echo "Halo, " . $nama . " - Hari ke-5!\n";
+$mode = "Branch fitur-sapaan";
+echo "Halo, " . $nama . " - Mode: " . $mode . "\n";
 ?>
